@@ -79,7 +79,7 @@ and grow your revenue through SEO
 ```
 preview
 
-live[]
+live[https://anandhues2004-kerala.github.io/homepages/]
 
 ![img](./Screenshot%202026-03-06%20105141.png)
 
